@@ -19,7 +19,7 @@ The theme also can work on older browsers.
 * Microsoft Edge: v79+
 * No IE(Internet Explorer)
 
-## Dark mode
+## Dark Mode
 
 You only need to check whether the `<html>` tag has a `is-dark-mode` CSS class to know the theme is in dark mode or not.
 
@@ -153,7 +153,7 @@ If you want to highlight most of your posts, you can set it only once:
 
 The theme integrated a built-in local search, site search of DuckDuckGo, Google, Bing, the search service of Site Search 360. The search config file is `partials/search.hbs`.
 
-### Enable the local search
+### Enable The Local Search
 
 * Go to Ghost Admin -> SETTINGS(Left sidebar of Ghost Admin) ->Integrations -> Custom integrations;
 * Click **Add custom integration**;
@@ -166,7 +166,7 @@ The theme integrated a built-in local search, site search of DuckDuckGo, Google,
 </script>
 ```
 
-### Disable the local search
+### Disable The Local Search
 
 * Remove the code snippet added by **Enable the local search**;
 * In `default.hbs`, find `local-search-modal`, comment the line;
