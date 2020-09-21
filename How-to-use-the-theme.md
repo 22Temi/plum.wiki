@@ -1,3 +1,24 @@
+## Browser Compatibility
+
+### Support
+
+The theme supports the last two versions of modern browsers. Supported browsers:
+
+* Chrome
+* Firefox
+* Safari
+* Microsoft Edge
+
+### Compatibility
+
+The theme also can work on older browsers.
+
+* Chrome: v29+
+* Firefox: v28+
+* Safari: v9+
+* Microsoft Edge: v79+
+* No IE(Internet Explorer)
+
 ## Dark mode
 
 You only need to check whether the `<html>` tag has a `is-dark-mode` CSS class to know the theme is in dark mode or not.
