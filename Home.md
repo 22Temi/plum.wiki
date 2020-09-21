@@ -1,1 +1,1 @@
-Welcome to the plum wiki!
+[How to use the theme](https://github.com/22Temi/plum/wiki/How-to-use-the-theme)
